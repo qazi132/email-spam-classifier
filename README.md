@@ -1,6 +1,6 @@
 # 🛡️ SpamShield — Email Spam Classifier
 
-> A sleek, AI-powered email spam classifier built with **Streamlit** and **scikit-learn**.  
+> A sleek, email spam classifier built with **Streamlit** and **scikit-learn**.  
 > Paste any email, hit **Classify**, and get instant spam/ham verdict with probabilities and risk analysis.
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)
@@ -192,11 +192,7 @@ Pull requests are welcome! For major changes, please open an issue first.
 4. Push to the branch (`git push origin feature/awesome-feature`)
 5. Open a Pull Request
 
----
 
-## 📜 License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ---
 
