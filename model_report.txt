@@ -1,0 +1,17 @@
+Accuracy  : 0.9167
+ROC-AUC   : 0.8333
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         ham       1.00      0.83      0.91         6
+        spam       0.86      1.00      0.92         6
+
+    accuracy                           0.92        12
+   macro avg       0.93      0.92      0.92        12
+weighted avg       0.93      0.92      0.92        12
+
+
+Confusion Matrix:
+[[5 1]
+ [0 6]]
